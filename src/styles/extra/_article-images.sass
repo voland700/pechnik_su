@@ -1,0 +1,175 @@
+@use '../abstracts' as a
+
+.images_articl-list,
+.artImg_wrap,
+.img_row,
+.photo_wrap
+    display: flex
+    flex-wrap: wrap
+    justify-content: space-around
+.artImg-one
+    width: 90%
+    margin: 0 auto
+.artImg-img
+    width: 100%
+    border: 1px solid var(--color-border)
+    border-radius: var(--radius-sm)
+    background: var(--color-background)
+
+.air_path,
+.fig-img
+    width: 100%
+    height: auto
+    border-radius: 3px
+
+figcaption.artImg-titel
+    padding: 1rem
+    font-size: 1.05rem
+    line-height: 1.35
+    font-weight: 600
+    color: var(--color-text)
+    margin-top: 0
+
+
+.fig-item,
+.img_elem
+    margin: 0 auto
+    border: 1px solid var(--color-border)
+    border-radius: var(--radius-sm)
+    background: var(--color-background) 
+    margin-bottom: 2rem
+
+    figcaption
+        padding: 1rem
+        font-size: 1rem
+        line-height: 1.35
+        font-weight: 600
+        color: var(--color-text)
+        margin-top: 0
+
+
+.fig-item,
+.img_elem,
+.img_elem
+    width: 90%
+ 
+.photo_f1,
+.photo_f2
+    width: 90%
+    margin: 0 auto
+    border: 1px solid var(--color-border)
+    border-radius: var(--radius-sm)
+    background: var(--color-background)
+    figcaption
+        padding: 1rem
+        font-size: 1rem
+        line-height: 1.35
+        font-weight: 600
+        color: var(--color-text)
+        margin-top: 0
+
+.photo_item
+    width: 100%
+    height: auto
+    border-radius: 3px
+
+.video_block
+    margin-top: 1rem
+    margin-bottom: 2rem
+
+.video_block-item
+    width: 90%
+    margin: 0 auto
+    overflow: hidden
+    border-radius: 3px
+
+.contacts_gallery_wrap
+    display: flex
+    flex-wrap: wrap
+.contacts_gallery_item
+    width: 100%
+    background-color: #fff
+    box-sizing: border-box
+    border: 1px solid #e7e7e7
+    padding: 2px
+.contacts_gallery_img
+    width: 100%
+
+
+
+@media (min-width: 450px)
+    .contacts_gallery_item
+        width: 50%
+
+@include a.up(sm)
+    .artImg-one
+        width: 80% 
+    .img_elem.el-2
+        width: 80%
+    .img_elem.el-3
+        width: 80%
+    .photo_f1
+        width: 80%
+    .photo_f2
+        width: 80%
+    .fig-item.rw30
+        width: 80%
+
+
+@include a.up(md)
+    .artImg-one
+        width: 70% 
+    .img_elem.el-2
+        width: 45%
+    .img_elem.el-3
+        width: 45%
+    .photo_f1
+        width: 70%
+    .photo_f2
+        width: 45%
+    .fig-item.rw30
+        width: 45%
+    .fig-item.rw25
+        width: 45%
+    .contacts_gallery_item
+        width: 33.33%
+
+@include a.up(lg)
+    .artImg-one
+        width: 60% 
+    .img_elem.el-2
+        width: 45%
+    .img_elem.el-3
+        width: 30% 
+    .photo_f1
+        width: 60%
+    .photo_f2
+        width: 45%
+    .fig-item.rw30
+        width: 45%
+    .fig-item.rw25
+        width: 30%
+    .video_block-item
+        width: 80%
+    .contacts_gallery_item
+        width: 25%
+
+@include a.up(xl)
+    .artImg-one
+        width: 50% 
+    .img_elem.el-2
+        width: 35%
+    .img_elem.el-3
+        width: 25% 
+    .photo_f1
+        width: 50%
+    .photo_f2
+        width: 35%
+    .fig-item.rw30
+        width: 35%
+    .fig-item.rw25
+        width: 25%
+    .video_block-item
+        width: 70%
+    .contacts_gallery_item.five
+        width: 20%
