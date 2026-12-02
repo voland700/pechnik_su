@@ -1,0 +1,62 @@
+@use '../abstracts' as a;
+
+.brand-card {
+  display: grid;
+  align-content: center;
+  gap: .25rem;
+  height: 100%;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: center;
+  text-decoration: none;
+  transition: border-color var(--duration-fast), color var(--duration-fast), box-shadow var(--duration-fast);
+
+  @media (hover: hover) {
+    &:hover {
+      border-color: var(--color-muted);
+      box-shadow: var(--shadow-soft);
+      color: var(--color-action-hover);
+    }
+  }
+
+  &:focus-visible {
+    outline-color: var(--color-action-hover);
+    outline-offset: 2px;
+  }
+
+  &:active {
+    border-color: var(--color-action-hover);
+    box-shadow: none;
+    color: var(--color-action-hover);
+  }
+}
+
+.brand-card__image {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  height: 5rem;
+
+  img {
+    width: auto;
+    height: auto;
+    max-width: min(100%, 10rem);
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+.brand-card__name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+@include a.up(md) {
+  .brand-card { padding: var(--space-4); }
+  .brand-card__name { font-size: var(--text-base); }
+}

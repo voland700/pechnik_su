@@ -1,0 +1,25 @@
+---
+import CatalogLayout from '../../layouts/CatalogLayout.astro';
+import BrandCard from '../../components/catalog/BrandCard.astro';
+import { brandsData } from '../../data/brands';
+import { showcaseData } from '../../data/showcase';
+
+const heading = 'Производители';
+const navigation = showcaseData.map(({ name }) => ({ name, url: '#' }));
+---
+<CatalogLayout
+  title={`${heading} — Pechnik.su`}
+  description="Производители печей, каминов, отопительного оборудования, печного литья и строительных материалов в каталоге Печного Центра."
+  heading={heading}
+  breadcrumbs={[{ label: heading }]}
+  navigation={navigation}
+>
+  <div class="brands-page">
+    <p class="brands-page__intro">В Печном Центре представлен широкий ассортимент продукции российских и зарубежных производителей печей, каминов, отопительного оборудования, печного литья и материалов для строительства печей и каминов. Выберите интересующего производителя, чтобы ознакомиться с ассортиментом его продукции в нашем каталоге.</p>
+    <ul class="brands-grid" role="list">
+      {brandsData.map(({ name, img, href }, index) => (
+        <li><BrandCard {name} {img} {href} eager={index < 3} /></li>
+      ))}
+    </ul>
+  </div>
+</CatalogLayout>

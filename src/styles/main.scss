@@ -26,6 +26,7 @@
 @use 'components/advantages';
 @use 'components/completed-works';
 @use 'components/brands-slider';
+@use 'components/brand-card';
 @use 'components/articles-list';
 @use 'components/article-detail';
 @use 'components/recommended-articles';
@@ -33,6 +34,7 @@
 @use 'pages/products-demo';
 @use 'pages/benefits-demo';
 @use 'pages/ui-kit';
+@use 'pages/brands';
 @use 'utils/accessibility';
 @use 'utils/shine';
 

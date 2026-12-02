@@ -1,0 +1,36 @@
+@use '../abstracts' as a;
+
+.brands-page__intro { margin-bottom: var(--space-5); }
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brand_top_img{
+	max-width: 200px;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.brand_text{
+	margin-bottom: 2.5rem;
+}
+
+@media (min-width: 360px) {
+  .brands-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@include a.up(md) {
+  .brands-grid { gap: var(--space-4); }
+}
+
+@include a.up(lg) {
+  .brands-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
